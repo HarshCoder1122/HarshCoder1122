@@ -7,7 +7,12 @@
 
 I build speech and language systems and turn them into products. I'm an Associate AI/ML Engineer at ScatterPie Analytics, where I built ScatterStudio and Dubly. I also founded [RevealIQ](https://revealiq.in) and run it solo, building Kautilya AI and AcademicIQ. Alongside that, I'm in the third year of a B.Tech in Electrical and Electronics Engineering.
 
-[LinkedIn](https://www.linkedin.com/in/harshcoder1122) &nbsp; [Hugging Face](https://huggingface.co/HarshSharma1212) &nbsp; [harsh@revealiq.in](mailto:harsh@revealiq.in)
+<a href="https://www.linkedin.com/in/harshcoder1122"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HarshCoder1122/HarshCoder1122/HEAD/assets/link-linkedin-dark.svg"/><img src="./assets/link-linkedin-light.svg" height="40" alt="LinkedIn"/></picture></a>
+<a href="https://huggingface.co/HarshSharma1212"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HarshCoder1122/HarshCoder1122/HEAD/assets/link-huggingface-dark.svg"/><img src="./assets/link-huggingface-light.svg" height="40" alt="Hugging Face"/></picture></a>
+<a href="https://ai.revealiq.in"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HarshCoder1122/HarshCoder1122/HEAD/assets/link-kautilya-dark.svg"/><img src="./assets/link-kautilya-light.svg" height="40" alt="Kautilya AI, live"/></picture></a>
+<a href="https://academic.revealiq.in"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HarshCoder1122/HarshCoder1122/HEAD/assets/link-academiciq-dark.svg"/><img src="./assets/link-academiciq-light.svg" height="40" alt="AcademicIQ, live"/></picture></a>
+<a href="https://revealiq.in"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HarshCoder1122/HarshCoder1122/HEAD/assets/link-revealiq-dark.svg"/><img src="./assets/link-revealiq-light.svg" height="40" alt="RevealIQ"/></picture></a>
+<a href="mailto:harsh@revealiq.in"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HarshCoder1122/HarshCoder1122/HEAD/assets/link-email-dark.svg"/><img src="./assets/link-email-light.svg" height="40" alt="Email harsh@revealiq.in"/></picture></a>
 
 <br/>
 
@@ -112,6 +117,15 @@ The from-scratch models are small on purpose. I use them to learn every stage: d
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HarshCoder1122/HarshCoder1122/HEAD/assets/results-dark.svg"/>
   <img src="./assets/results-light.svg" width="100%" alt="1st, Design Spark Challenge, Intellect Design Arena. 1st, VSIPS Hackathon. 2nd, IIFM Hackathon, Team Hardini. 3rd, Elevare, CVS DU. Top 5, Startup Competition, IIM BHU."/>
+</picture>
+
+<br/>
+
+### GitHub activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HarshCoder1122/HarshCoder1122/output/contributions-dark.svg"/>
+  <img src="https://raw.githubusercontent.com/HarshCoder1122/HarshCoder1122/output/contributions-light.svg" width="100%" alt="GitHub contributions in the last year. A snake eats the contribution grid and turns it into a weekly waveform."/>
 </picture>
 
 <br/>
